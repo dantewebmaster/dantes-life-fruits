@@ -52,7 +52,6 @@ body{margin:0;background:#acdfe7;color:#fff6d9;font:16px system-ui;overflow:hidd
 #titleMenu button:enabled:hover,#overwrite button:hover{transform:translateY(-2px)}
 #titleMenu button:focus-visible,#overwrite button:focus-visible{outline:3px solid white;outline-offset:4px}
 #slotDate{display:block;font:500 13px system-ui;margin-top:4px}
-#titleMenu #fileStart{font-size:14px;color:#fff6d5;background:#173c32a8;box-shadow:none;min-height:0;margin-top:16px}
 #menuMessage{max-width:310px;color:#fff9db;margin:8px 0 0}
 #overwrite{box-sizing:border-box;background:#fff3d7;color:#482c20;border:0;padding:28px;border-radius:23px;width:min(440px,calc(var(--gw) * 0.9));box-shadow:0 20px 70px #24180555}
 #overwrite::backdrop{background:#103326ab;backdrop-filter:blur(4px)}
@@ -120,7 +119,7 @@ body{margin:0;background:#acdfe7;color:#fff6d9;font:16px system-ui;overflow:hidd
 @media(orientation:landscape) and (max-height:600px), (orientation:portrait) and (max-width:600px){
 .touch #titleMenu{padding-block:10px}
 .touch #titleMenu h1{font-size:clamp(32px,calc(var(--gh) * 0.11),60px);margin:0 0 calc(var(--gh) * 0.02)}
-.touch #titleMenu button,.touch #titleMenu #fileStart{margin:4px 0;min-height:35px;font-size:14px;padding:8px 16px;border-radius:12px}
+.touch #titleMenu button{margin:4px 0;min-height:35px;font-size:14px;padding:8px 16px;border-radius:12px}
 .touch #slotDate{font-size:11px;margin:0}
 .touch #menuMessage:empty{display:none}
 .touch #inventory header{padding:10px 18px}
@@ -130,7 +129,6 @@ body{margin:0;background:#acdfe7;color:#fff6d9;font:16px system-ui;overflow:hidd
 .touch #toolRow button,.touch #gearRow button{padding-inline:9px;font-size:11px}
 .touch #demoControls button{padding-inline:6px}
 .touch #staminaHUD{bottom:calc(var(--b) + 48px)}
-.touch #titleMenu #fileStart{margin-top:4px}
 }
 .touch #demoControls button,.touch button{touch-action:manipulation}
 .touch #touchPad button,.touch #walkPad{touch-action:none}
@@ -158,7 +156,7 @@ body.sideways{transform:translateX(var(--gh)) rotate(90deg);
 @media(max-height:340px),(max-width:340px){
 .touch #titleMenu{padding-block:5px}
 .touch #titleMenu h1{font-size:30px;margin:0 0 4px}
-.touch #titleMenu button,.touch #titleMenu #fileStart{margin:3px 0;padding-block:5px;min-height:30px}
+.touch #titleMenu button{margin:3px 0;padding-block:5px;min-height:30px}
 .touch #overwrite{padding:14px}
 }
 .touch,.touch #inventory,.touch #titleScene,.touch #overwrite{touch-action:pan-y}
@@ -279,7 +277,6 @@ body.sideways{transform:translateX(var(--gh)) rotate(90deg);
 #titleMenu #startGame svg{color:inherit!important}
 #titleScene #titleMenu button:enabled:hover{transform:translateX(5px)}
 #titleScene #titleMenu button:active{transform:scale(.97)}
-#titleScene #titleMenu #fileStart{background:transparent;border:0;box-shadow:none;font-size:clamp(12px,calc(2*var(--unit)),15px);margin:0;padding:.75em 1em}
 #titleScene #slotDate{font-size:.72em;margin-top:.28em;color:#ffe7ae}
 #titleMenu #resumeGame:disabled{opacity:.78}
 #menuMessage:empty{display:none}
@@ -291,7 +288,6 @@ body.sideways{transform:translateX(var(--gh)) rotate(90deg);
  @keyframes arrive{from{opacity:0;translate:-20px 6px}}
 }
 @media(max-height:350px),(max-width:350px){
-.touch #titleScene #titleMenu button{padding-block:.45em}
 .touch #titleScene #titleMenu h1{font-size:calc(var(--gh)*.115)}
 }
 #titleScene #titleMenu h1{font-size:min(calc(11.5*var(--unit)),calc(var(--gw)*.085));padding-right:0}
@@ -299,14 +295,13 @@ body.sideways{transform:translateX(var(--gh)) rotate(90deg);
 #boot{position:fixed;inset:0;z-index:1000;display:grid;place-items:center;background:radial-gradient(ellipse at 50% 15%,#326751,transparent 75%),#102f2b;color:#fff5d6}
 #boot.done{opacity:0;pointer-events:none;visibility:hidden;transition:opacity .36s,visibility 0s .36s}
 #boot section{width:min(78%,380px);text-align:center}
-#boot svg{width:min(92px,calc(var(--gh)*.22));filter:drop-shadow(0 6px 0 #082b2644)}
 #boot strong{display:block;font:italic bold min(43px,calc(var(--gh)*.115),calc(var(--gw)*.09))/1.12 Georgia,serif;letter-spacing:-.045em;margin:.24em 0 .8em}
 #boot progress{appearance:none;-webkit-appearance:none;display:block;width:100%;height:9px;background:#092824;border:none;border-radius:9px;overflow:hidden;color:#ffc951}
 #boot progress::-webkit-progress-bar{background:#092824}
 #boot progress::-webkit-progress-value{background:linear-gradient(90deg,#e88b36,#ffdf78);border-radius:9px}
 #boot progress::-moz-progress-bar{background:#ffc951}
 #boot small{display:flex;justify-content:space-between;margin-top:11px;font:600 14px system-ui;color:#ffdf96}
-#saveBooks{--u:min(calc(var(--gh)*.01),7px,calc(var(--gw)*.0077));box-sizing:border-box;width:min(94%,840px);width:min(calc(var(--gw)*.94),840px);max-width:none;max-height:calc(var(--gh)*.95);padding:calc(4*var(--u)) 4%;border:1px solid #ffecb973;border-radius:22px;color:#fff1cc;background:radial-gradient(ellipse at top,#326452,#12352e);box-shadow:0 18px 60px #10251eba;touch-action:pan-y}
+#saveBooks{--u:min(calc(var(--gh)*.01),7px,calc(var(--gw)*.0077));box-sizing:border-box;width:min(calc(var(--gw)*.94),840px);max-width:none;max-height:calc(var(--gh)*.95);padding:calc(4*var(--u)) 4%;border:1px solid #ffecb973;border-radius:22px;color:#fff1cc;background:radial-gradient(ellipse at top,#326452,#12352e);box-shadow:0 18px 60px #10251eba;touch-action:pan-y}
 #saveBooks::backdrop{background:#081f1ac7}
 .sideways #saveBooks{position:fixed;inset:50% auto auto 50%;margin:0;transform:translate(-50%,-50%) rotate(90deg);padding-inline:calc(var(--gw)*.04)}
 #saveBooks header{display:flex;align-items:center;justify-content:space-between;margin-bottom:calc(4*var(--u))}
@@ -322,8 +317,76 @@ body.sideways{transform:translateX(var(--gh)) rotate(90deg);
 #slotShelf small{font:500 clamp(10px,calc(2.55*var(--u)),14px) system-ui;color:#ffd88b;margin-top:4px}
 #slotShelf i{font:normal calc(10*var(--u)) Georgia;height:65%;display:grid;place-items:center;width:70%;border:1px dashed #fffa;border-radius:5px}
 #slotShelf button:disabled{opacity:.6;cursor:default}
-</style><div id=boot role=status><section>
-<svg viewBox="0 0 108 80" aria-hidden="true"><path fill="#bf6535" d="M2 17Q29 9 54 23Q79 9 106 17V74Q82 68 54 79Q26 68 2 74Z"/><path fill="#ffe1a3" d="M7 10Q32 5 54 20V72Q33 59 7 66Z"/><path fill="#fff5d6" d="M101 10Q76 5 54 20V72Q75 59 101 66Z"/><path stroke="#ca965c" stroke-width="3" fill="none" d="M15 25Q30 22 46 30M15 35Q30 32 46 40M15 45Q30 42 39 48"/><path fill="#ffae33" d="M79 29C92 27 97 52 77 54S71 36 79 29"/><path fill="#438459" d="M80 30Q76 16 64 21Q68 31 80 30"/></svg>
+/* A imagem ultrapassa o recorte para cobrir pixels fracionários após rotação. */
+#titleScene,#boot{inset:-3px}
+@supports(height:100dvh){
+ body.touch:not(.sideways){width:100dvw;height:100dvh}
+ body.touch.sideways{width:100dvh;height:100dvw;transform:translateX(100dvw) rotate(90deg)}
+}
+#titleScene{overflow-x:hidden;scrollbar-width:none}
+#titleScene #aerial,#titleScene #landscape{width:100%!important;height:100%!important;inset:0}
+#titleScene #titleMenu{box-sizing:border-box;padding-block:calc(var(--unit)*3);padding-left:max(calc(var(--gw)*.07),var(--l,0px));--row:clamp(38px,calc(var(--gh)*.122),68px)}
+#titleScene #titleMenu button{height:var(--row);padding:0 1em;margin:calc(var(--unit)*.86) 0;gap:.72em;border-radius:14px;box-shadow:0 4px #092a24,inset 0 2px #ffffff20}
+#titleScene #titleMenu button svg.gameIcon{width:clamp(25px,calc(var(--row)*.62),38px);height:auto}
+.gameIcon{display:block;aspect-ratio:1;fill:none;stroke:#193630;stroke-width:2.45;stroke-linecap:round;stroke-linejoin:round;filter:drop-shadow(0 2px 0 #10292066);pointer-events:none}
+#prefsButton,#fullScreen{box-sizing:border-box;width:44px;height:44px;padding:0;background:linear-gradient(#326958,#143f38);border:1.5px solid #ffe6a9;border-radius:14px;box-shadow:0 3px #092d26,inset 0 2px #ffffff29}
+#prefsButton .gameIcon,#fullScreen .gameIcon{width:30px;margin:auto}
+#prefsButton:active,#fullScreen:active{transform:translateY(2px)}
+#titleScene #slotDate{margin-top:1px}
+#bootBook{position:relative;width:min(136px,calc(var(--gh)*.32));aspect-ratio:1.65;margin:0 auto 1.4em;perspective:480px;filter:drop-shadow(0 10px 5px #09231f55)}
+#bootBook div{position:absolute;inset:0;transform:rotateX(24deg) rotateZ(-5deg);transform-style:preserve-3d;background:#b95935;border-radius:8%;box-shadow:0 5px #733f2d}
+#bootBook i{position:absolute;left:50%;top:-3%;width:46%;height:96%;border-radius:3% 12% 6% 2%;transform-origin:left center;background:linear-gradient(90deg,#dcb78399,transparent 26%),repeating-linear-gradient(transparent 0 14%,#99b6ae88 14% 16%),#fff4ce;box-shadow:0 2px #d1a970,0 4px #fff1bd;transform:rotateY(-6deg) skewY(-6deg)}
+#bootBook i:first-child{transform:rotateY(-174deg) skewY(-6deg)}
+#bootBook i:nth-child(n+3){animation:leafThrough 1.56s linear infinite;box-shadow:inset 0 -2px #ddbd86;will-change:transform}
+#bootBook i:nth-child(4){animation-delay:-.52s}
+#bootBook i:nth-child(5){animation-delay:-1.04s}
+#boot.done #bootBook i{animation-play-state:paused}
+@keyframes leafThrough{
+ 0%,40%{transform:rotateY(-7deg) skewY(-6deg)}
+ 56%{transform:rotateY(-42deg) skewY(-12deg)}
+ 70%{transform:rotateY(-90deg) skewY(-9deg)}
+ 86%{transform:rotateY(-143deg) skewY(-7deg)}
+ 100%{transform:rotateY(-173deg) skewY(-6deg)}
+}
+@media(prefers-reduced-motion:reduce){#bootBook i:nth-child(n+3){animation:none}}
+</style><svg aria-hidden="true" width="0" height="0" style="position:absolute;pointer-events:none" xmlns="http://www.w3.org/2000/svg">
+<defs>
+<linearGradient id="inkGold" x2="0" y2="1"><stop stop-color="#fff3a1"/><stop offset="1" stop-color="#ffac35"/></linearGradient>
+<linearGradient id="inkMint" x2="0" y2="1"><stop stop-color="#ecffde"/><stop offset="1" stop-color="#63caba"/></linearGradient>
+<symbol id="glyph-play" viewBox="0 0 40 40">
+ <path fill="#27745c" d="M8 8Q8 3 13 5L34 17Q39 21 34 25L13 36Q8 38 8 33Z"/>
+ <path fill="url(#inkMint)" d="M8 7Q8 2 13 4L34 16Q39 19 34 22L13 33Q8 35 8 30Z"/>
+ <path stroke="white" d="M12 17V9l8 4"/>
+</symbol>
+<symbol id="glyph-book" viewBox="0 0 40 40">
+ <path fill="#a44631" d="M5 10Q5 6 10 6L33 4V34L10 37Q5 37 5 32Z"/>
+ <path fill="#fff2c3" d="M10 26L32 24V31L10 34Q4 31 10 26"/>
+ <path fill="#f47845" d="M5 30V9Q5 5 10 5L33 3V26L10 28Q6 28 5 30Z"/>
+ <path d="M11 6V27"/><path fill="url(#inkGold)" d="M18 5L27 4V19L22 15L18 19Z"/>
+</symbol>
+<symbol id="glyph-fight" viewBox="0 0 40 40">
+ <path fill="url(#inkMint)" d="M5 4L13 6L30 26L26 30L6 13Z"/>
+ <path fill="url(#inkGold)" d="M24 29L29 24L37 33L33 37ZM20 31L31 20L34 23L23 34Z"/>
+ <path fill="url(#inkMint)" d="M35 4L27 6L10 26L14 30L34 13Z"/>
+ <path stroke="#fff" d="M30 10L16 24"/>
+ <path fill="url(#inkGold)" d="M16 29L11 24L3 33L7 37ZM20 31L9 20L6 23L17 34Z"/>
+</symbol>
+<symbol id="glyph-folder" viewBox="0 0 40 40">
+ <path fill="#e28539" d="M4 31V8Q4 6 7 6H16L20 10H33V32Z"/>
+ <path fill="#fff6db" d="M9 22V8L30 5L32 23Z"/>
+ <path fill="url(#inkGold)" d="M4 32L7 15H37L33 34H6Z"/>
+ <path d="M21 29V20L16 24M21 20L26 24"/>
+</symbol>
+<symbol id="glyph-gear" viewBox="0 0 40 40">
+ <path fill="url(#inkGold)" d="M16 3H24L25 8L29 10L34 9L38 16L34 19V22L38 25L34 32L29 30L25 32L24 37H16L15 32L11 30L6 32L2 25L6 22V18L2 15L6 8L11 10L15 8Z"/>
+ <circle cx="20" cy="20" r="7" fill="#29605a"/><path stroke="#fff8d7" d="M11 17Q13 11 20 10"/>
+</symbol>
+<symbol id="glyph-full" viewBox="0 0 40 40">
+ <path fill="url(#inkGold)" d="M4 16V4H16V10H10V16ZM24 4H36V16H30V10H24ZM36 24V36H24V30H30V24ZM16 36H4V24H10V30H16Z"/>
+</symbol>
+</defs></svg>
+<div id=boot role=status><section>
+<div id=bootBook aria-hidden="true"><div><i></i><i></i><i></i><i></i><i></i></div></div>
 <strong>Páginas de Dante</strong><progress id=loadBar max=100 value=0 aria-label="Carregamento"></progress><small><span id=loadStep>Carregando o jogo…</span><span id=loadPercent>0%</span></small><button id=retryGame hidden>Recarregar jogo</button>
 </section></div>
 
@@ -359,10 +422,10 @@ body.sideways{transform:translateX(var(--gh)) rotate(90deg);
 <use href="#leafD" transform="translate(1161 784) rotate(-58) scale(1.8)"/><use href="#leafD" transform="translate(1161 784) rotate(-15) scale(2)"/><use href="#leafD" transform="translate(1161 784) scale(-1.6 1.6)"/>
 <g fill="#ffcc57"><circle cx="1108" cy="747" r="8"/><circle cx="1082" cy="759" r="6"/><circle cx="1207" cy="708" r="10"/><circle cx="1031" cy="784" r="7"/></g>
 </svg>
-<div id=titleMenu><h1>Páginas <em>de Dante</em></h1><button id=startGame><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path fill="currentColor" d="M6 4v16l14-8Z"/></svg><span>Começar jogo</span></button>
-<button id=resumeGame disabled><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 20V5q0-2 3-2h11v14H8q-6 0-2 4h13M9 3v9l3-2 3 2V3"/></svg><span>Carregar progresso<span id=slotDate></span></span></button>
-<button id=combatDemo><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3l5 1 12 15-1 1L4 8ZM21 3l-5 1-3 4m-4 5-6 7 1 1 7-6m5-4 4-4 1-4M3 14l7 7m4 0 7-7"/></svg><span>Demo de combate</span></button>
-<button id=fileStart><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 18V5h7l2 3h9v11H3Zm9-7v6m-3-3 3 3 3-3"/></svg><span>Abrir cópia da partida</span></button>
+<div id=titleMenu><h1>Páginas <em>de Dante</em></h1><button id=startGame><svg class="gameIcon" aria-hidden="true" viewBox="0 0 40 40"><use href="#glyph-play"/></svg><span>Começar jogo</span></button>
+<button id=resumeGame disabled><svg class="gameIcon" aria-hidden="true" viewBox="0 0 40 40"><use href="#glyph-book"/></svg><span>Carregar progresso<span id=slotDate></span></span></button>
+<button id=combatDemo><svg class="gameIcon" aria-hidden="true" viewBox="0 0 40 40"><use href="#glyph-fight"/></svg><span>Demo de combate</span></button>
+<button id=fileStart><svg class="gameIcon" aria-hidden="true" viewBox="0 0 40 40"><use href="#glyph-folder"/></svg><span>Abrir cópia da partida</span></button>
 <input id=menuFile type=file accept=".json,application/json" hidden>
 <p id=menuMessage role=status></p></div></main>
 <dialog id=album aria-labelledby=albumTitle>
@@ -390,8 +453,8 @@ body.sideways{transform:translateX(var(--gh)) rotate(90deg);
 <p id=replaceInfo></p><menu><button id=cancelSave autofocus>Cancelar</button><button id=confirmSave>Continuar</button></menu>
 </dialog>
 <div id=saveNotice hidden role=status></div>
-<button hidden id=fullScreen aria-label="Alternar tela cheia">⛶</button>
-<button id=prefsButton title="Configurações" aria-label="Configurações" aria-haspopup=dialog><svg viewBox="0 0 24 24" width="23" height="23" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="2"><path d="M3 6h4m5 0h9M3 12h10m5 0h3M3 18h3m5 0h10"/><circle cx="9.5" cy="6" r="2.3"/><circle cx="15.5" cy="12" r="2.3"/><circle cx="8.5" cy="18" r="2.3"/></svg></button>
+<button hidden id=fullScreen aria-label="Alternar tela cheia"><svg class="gameIcon" aria-hidden="true" viewBox="0 0 40 40"><use href="#glyph-full"/></svg></button>
+<button id=prefsButton title="Configurações" aria-label="Configurações" aria-haspopup=dialog><svg class="gameIcon" aria-hidden="true" viewBox="0 0 40 40"><use href="#glyph-gear"/></svg></button>
 <dialog id=prefs aria-labelledby=prefsTitle>
 <header><button id=cancelPrefs aria-label="Fechar sem aplicar">×</button><h2 id=prefsTitle>Configurações</h2></header>
 <section>
