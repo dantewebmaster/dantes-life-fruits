@@ -1,7 +1,7 @@
 <!doctype html><html lang=pt-BR><head><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover"><!-- Assets by Kobo Assets / Low Poly Japanese Animals -->
 <title>Páginas de Dante</title>
-  <script type="module" crossorigin src="./assets/index-DPv5fSFg.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-CuSoUYXI.css">
+  <script type="module" crossorigin src="./assets/index-l45dCHyi.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-DiDL1ip0.css">
 </head><body>
 <svg aria-hidden="true" width="0" height="0" style="position:absolute;pointer-events:none" xmlns="http://www.w3.org/2000/svg">
 <defs>
@@ -76,6 +76,39 @@
 <div id=bootBook aria-hidden="true"><div><i></i><i></i><i></i><i></i><i></i></div></div>
 <strong>Páginas de Dante</strong><progress id=loadBar max=100 value=0 aria-label="Carregamento"></progress><small><span id=loadStep>Carregando o jogo…</span><span id=loadPercent>0%</span></small><button id=retryGame hidden>Recarregar jogo</button>
 </section></div>
+
+<dialog id="worldMap" aria-label="Mapa de Dante">
+<div id="mapBook">
+<div class="mapPage mapRight"><div class="mapPaper">
+<svg viewBox="500 0 500 500" aria-hidden="true">
+<defs>
+<path id="valleyRoads" d="M290 368 Q319 389 356 388
+M438 362 Q503 333 474 251
+M442 389 Q479 382 514 344 T610 338 Q654 325 711 354
+M183 204 C243 275 301 267 344 246
+M186 177 Q253 153 334 156 T447 145
+M533 148 Q557 180 586 169
+M474 213 Q532 220 587 186
+M475 249 C541 273 591 208 658 240 Q715 261 759 225
+M135 226 C98 239 92 339 158 351"/>
+<g id="mapRoads" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<use href="#valleyRoads" stroke="#e3ab52" stroke-width="12" opacity=".46"/>
+<use href="#valleyRoads" stroke="#b4612e" stroke-width="2.7" transform="translate(0 -4)"/>
+<use href="#valleyRoads" stroke="#a85927" stroke-width="2.2" transform="translate(1 4)"/>
+<use href="#valleyRoads" stroke="#c07833" stroke-width="2" stroke-dasharray="9 3 2 4 5 6" opacity=".76"/>
+</g></defs><use href="#mapRoads"/></svg>
+<div class="mapLabels" id="mapEast"></div></div>
+<button id="mapBack" autofocus aria-label="Voltar"><svg width="28" height="28" viewBox="0 0 24 24" aria-hidden="true"><path d="M11 5 4 12l7 7M4 12l15-1" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+</div>
+<div class="mapPage" id="mapLeaf">
+<div class="mapPaper">
+<svg viewBox="0 0 500 500" aria-hidden="true"><use href="#mapRoads"/></svg>
+<div class="mapLabels" id="mapWest"></div>
+</div>
+<div id="mapCover" aria-hidden="true"><span>Mapa de Dante</span></div>
+</div>
+</div>
+</dialog>
 
 <main id=titleScene>
 <svg id=landscape viewBox="0 0 1400 840" preserveAspectRatio="xMaxYMid slice" aria-hidden=true>
