@@ -1,7 +1,7 @@
 <!doctype html><html lang=pt-BR><head><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover"><!-- Assets by Kobo Assets / Low Poly Japanese Animals -->
 <title>Páginas de Dante</title>
-  <script type="module" crossorigin src="./assets/index-5B-JxqHj.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-BsXrGb5V.css">
+  <script type="module" crossorigin src="./assets/index-DU4_l0mQ.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-B2utSL9f.css">
 </head><body>
 <svg aria-hidden="true" width="0" height="0" style="position:absolute;pointer-events:none" xmlns="http://www.w3.org/2000/svg">
 <defs>
@@ -58,6 +58,24 @@
 <path d="M6 8L12 7M27 7L33 8M16 26L22 25M16 30L22 29" stroke="#783522" stroke-width="2.5"/>
 <path d="M6 6L12 5M27 5L33 6" stroke="#fff1aa" stroke-width="2"/>
 </g><path d="M9 7Q19 14 30 7" fill="none" stroke="#602624" stroke-width="4"/><path d="M9 7Q19 14 30 7" fill="none" stroke="#ff7450" stroke-width="2.2"/><rect x="15" y="8" width="9" height="5" rx="2" fill="#683622"/></g></symbol>
+<symbol id="glyph-sword" viewBox="0 0 40 40">
+ <g transform="rotate(43 20 20)" stroke="#482417" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round">
+  <path d="M15 25V2L20 -3L25 2V25Z" fill="url(#inkGold)"/>
+  <path d="M20 0L24 3V24H20Z" fill="#cf7935" stroke="none"/>
+  <path d="M17 20V3L20 0" fill="none" stroke="#fff2bb" stroke-width="1.6"/>
+  <path d="M22 6L21 13M22 17V21" stroke="#9e5023" stroke-width="1.3"/>
+  <rect x="16.8" y="26" width="6.4" height="14" rx="2" fill="#924524"/>
+  <path d="M18 32L22 30M18 36L22 34" stroke="#edaa59" stroke-width="1.7"/>
+  <rect x="15.6" y="38" width="8.8" height="4.5" rx="1.5" fill="#ca7531"/>
+  <rect x="9" y="23" width="22" height="5.5" rx="1.8" fill="#b65c28"/>
+  <path d="M11 25H29" stroke="#ffc568" stroke-width="1.6"/>
+ </g>
+</symbol>
+<symbol id="glyph-slash" viewBox="0 0 40 40">
+ <path d="M3 23Q3 3 27 2Q11 7 3 23Z" fill="#fff8d7" stroke="#8b4221" stroke-width="1.5" stroke-linejoin="round"/>
+ <path d="M15 35Q32 29 37 13Q37 32 15 35Z" fill="#fff8d7" stroke="#8b4221" stroke-width="1.5" stroke-linejoin="round"/>
+ <use href="#glyph-sword" width="40" height="40"/>
+</symbol>
 <symbol id="glyph-draw" viewBox="0 0 40 40"><g transform="rotate(-17 20 20)"><g fill="none" stroke-linejoin="round" stroke-linecap="round">
 <path d="M9 6Q9 18 20 20Q30 17 30 6M20 20L19 34" stroke="#482417" stroke-width="9"/>
 <path d="M9 6Q9 18 20 20Q30 17 30 6M20 20L19 34" stroke="#b65c28" stroke-width="5.9"/>
@@ -206,8 +224,8 @@ M135 226 C98 239 92 339 158 351"/>
 <div hidden id=touchPad>
  <div id=walkPad><i id=thumb></i></div>
  <div id=toolRow><button id=bagTouch aria-label="Abrir bolsa"><svg aria-hidden="true" class="gameIcon" viewBox="0 0 40 40"><use href="#glyph-bag"/></svg></button></div>
- <div id=gearRow><button id=slingTouch aria-label="Estilingue"><svg aria-hidden="true" viewBox="0 0 40 40"><use href="#glyph-sling"/></svg></button><button id=woodTouch>Espada</button><button id=ammoTouch>Pedra</button><button id=leaveTouch>Sair</button></div>
- <button id=slowTouch aria-label="Andar furtivamente" aria-pressed=false><svg aria-hidden="true" class="gameIcon" viewBox="0 0 40 40"><use href="#glyph-sneak"/></svg></button><button id=fireTouch><svg aria-hidden="true" viewBox="0 0 40 40"><use href="#glyph-draw"/></svg><span id=fireLabel>Atacar</span></button>
+ <div id=gearRow><button id=slingTouch aria-label="Estilingue"><svg aria-hidden="true" viewBox="0 0 40 40"><use href="#glyph-sling"/></svg></button><button id=woodTouch aria-label="Espada" aria-pressed=false><svg aria-hidden="true" viewBox="0 0 40 40"><use href="#glyph-sword"/></svg></button><button id=ammoTouch>Pedra</button><button id=leaveTouch>Sair</button></div>
+ <button id=slowTouch aria-label="Andar furtivamente" aria-pressed=false><svg aria-hidden="true" class="gameIcon" viewBox="0 0 40 40"><use href="#glyph-sneak"/></svg></button><button id=fireTouch><svg aria-hidden="true" viewBox="0 0 40 40"><use href="#glyph-draw"/></svg><svg aria-hidden="true" class="slashIcon" viewBox="0 0 40 40"><use href="#glyph-slash"/></svg><span id=fireLabel>Atacar</span></button>
  <div id=touchSight hidden></div>
 </div>
 
