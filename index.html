@@ -1,7 +1,7 @@
 <!doctype html><html lang=pt-BR><head><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover"><!-- Assets by Kobo Assets / Low Poly Japanese Animals -->
 <title>Páginas de Dante</title>
-  <script type="module" crossorigin src="./assets/index-BHvoLRfa.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-CrUj_VRL.css">
+  <script type="module" crossorigin src="./assets/index-BdLcCFys.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-BYUsGI_y.css">
 </head><body>
 <svg aria-hidden="true" width="0" height="0" style="position:absolute;pointer-events:none" xmlns="http://www.w3.org/2000/svg">
 <defs>
@@ -251,6 +251,7 @@ M135 226 C98 239 92 339 158 351"/>
 
 <button hidden id=fullScreen aria-label="Alternar tela cheia"><svg class="gameIcon" aria-hidden="true" viewBox="0 0 40 40"><use href="#glyph-full"/></svg></button>
 <button id=prefsButton title="Configurações" aria-label="Configurações" aria-haspopup=dialog><svg class="gameIcon" aria-hidden="true" viewBox="0 0 40 40"><use href="#glyph-gear"/></svg></button>
+<span id=notebookNotice hidden aria-hidden=true><svg class="gameIcon" viewBox="0 0 40 40"><use href="#glyph-book"/></svg></span>
 <dialog id=prefs aria-labelledby=prefsTitle>
 <header><button id=cancelPrefs aria-label="Fechar sem aplicar">×</button><h2 id=prefsTitle><svg class="gameIcon" aria-hidden="true" viewBox="0 0 40 40"><use href="#glyph-gear"/></svg>Configurações</h2></header>
 <section>
@@ -297,7 +298,12 @@ M135 226 C98 239 92 339 158 351"/>
 <div id=staminaHUD hidden><span id=staminaLabel></span><div><i id=staminaFill></i></div></div><div class="enemyHealth" id="enemyHealth0" hidden aria-hidden="true"></div><div class="enemyHealth" id="enemyHealth1" hidden aria-hidden="true"></div><div class="enemyHealth" id="enemyHealth2" hidden aria-hidden="true"></div><div class="enemyHealth" id="enemyHealth3" hidden aria-hidden="true"></div><div id=demoControls hidden><div><button id=demoSnake>Cobra</button><button id=demoCoral>Coral</button><button id=demoFox>Raposa</button><button id=demoBoar>Javali</button></div><div><button id=demoSling>F · Estilingue</button><button id=demoWood>G · Espada</button></div><button id=repeatDemo>Repetir</button><button id=demoMenu>Menu</button></div>
 <div id=aimBar hidden><div id=meter><div id=power></div></div><span id=emptyTree hidden>Sem frutos　</span><span id=aimOptions><span id=throwText>Segure e solte o clique</span>　 <kbd>R</kbd> <span id=ammo><svg aria-hidden="true" viewBox="0 0 40 40"><use href="#glyph-stone"/></svg><span id=ammoLabel></span></span>　 </span><kbd>Esc</kbd> Sair</div><button id=tvControl hidden><kbd>T</kbd><span id=tvLabel></span></button><button id=interact hidden><kbd>E</kbd><span id=verb></span></button>
 
-<div id=inventory hidden role=dialog aria-modal=true aria-label="Bolsa do Dante"><section id=bagView><header><div class="bagHeading"><svg aria-hidden="true" class="gameIcon" viewBox="0 0 40 40"><use href="#glyph-bag"/></svg><h1>Bolsa do Dante</h1><span id=scoreTotal></span><button id=closeBag aria-label="Fechar bolsa">×</button></div><small id=catTask></small><div id=bagTabs role=group aria-label="Conteúdo da bolsa"><button id=itemsTab aria-pressed=true><svg aria-hidden="true" class="gameIcon" viewBox="0 0 40 40"><use href="#glyph-items"/></svg>Itens</button><button id=gearTab aria-pressed=false><svg aria-hidden="true" class="gameIcon" viewBox="0 0 40 40"><use href="#glyph-fight"/></svg>Equipamentos</button></div></header><div id=slots></div><div id=total></div></section><section id=basketView hidden><header><button id=closeBasket aria-label="Fechar cesta">×</button><svg aria-hidden="true" viewBox="0 0 40 40"><use href="#glyph-basket"/></svg><b>COZINHA</b><h1>Cesta de frutas</h1></header><div id=basketContents></div><div id=offer></div><button id=allFruit>Guardar todas as frutas</button></section></div>
+<div id=inventory hidden role=dialog aria-modal=true aria-label="Bolsa do Dante"><section id=bagView><header><div class="bagHeading"><svg aria-hidden="true" class="gameIcon" viewBox="0 0 40 40"><use href="#glyph-bag"/></svg><h1>Bolsa do Dante</h1><span id=scoreTotal></span><button id=closeBag aria-label="Fechar bolsa">×</button></div><small id=catTask></small><div id=bagTabs role=group aria-label="Conteúdo da bolsa"><button id=itemsTab aria-pressed=true><svg aria-hidden="true" class="gameIcon" viewBox="0 0 40 40"><use href="#glyph-items"/></svg>Itens</button><button id=gearTab aria-pressed=false><svg aria-hidden="true" class="gameIcon" viewBox="0 0 40 40"><use href="#glyph-fight"/></svg>Equipamentos</button></div></header><div id=slots></div><div id=total></div></section><section id=basketView class=storageView hidden>
+<header><button id=closeBasket aria-label="Fechar cesta">×</button><svg class=gameIcon aria-hidden=true viewBox="0 0 40 40"><use href="#glyph-basket"/></svg><h1>Cesta da cozinha</h1></header>
+<div class=stores>
+<div><h3 id=bagStock></h3><div id=offer class=storageList></div><button id=allFruit>Guardar todas as frutas</button></div>
+<div><h3 id=basketStock></h3><div id=basketContents class=storageList></div></div>
+</div></section></div>
 
 <div id=reward hidden role=status aria-label="Missão cumprida! 100 pontos. Continue explorando.">
 <div id=rewardCard aria-hidden=true>
